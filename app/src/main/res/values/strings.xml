@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    <string name="main_text">My First Application</string>
+    <string name="student_info">Student: Kaverin 3.2: Isip-1</string>
+</resources>
